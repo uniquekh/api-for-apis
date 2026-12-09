@@ -16,7 +16,7 @@
 "CW_UTK_API": "https://cw-ut-apiqwe-8280116bc676.herokuapp.com/api/vid-details",
 "APPX_ZIP_DL": "https://appx-zip-final1234-bcb09034673c.herokuapp.com/api/keys",
 "VID_CRYPT_KEYS": "https://vid-crypt-keysht-a97e28a9ad51.herokuapp.com",
-"ZIP_CK_API": "https://zip-keys-from-url-2f25ba02ad5c.herokuapp.com",
+"ZIP_CK_API": "https://zip-kesys-frm-url-2f4de45a4113.herokuapp.com",
 "PW_EXTRACTOR_API": "https://pw-extractorapiej-93a346d3753b.herokuapp.com",
 "CW_MERGED_API": "https://cw-mwreg-api-5eaaaad130f8.herokuapp.com",
 "DAMS_EXTRACTOR_API": "https://dams-wo2435-ad5c42cb984d.herokuapp.com",
