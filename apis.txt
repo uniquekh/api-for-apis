@@ -21,7 +21,7 @@
 "CW_MERGED_API": "https://cw-mwreg-api-5eaaaad130f8.herokuapp.com",
 "DAMS_EXTRACTOR_API": "https://dams-wo2435-ad5c42cb984d.herokuapp.com",
 "APPX_EXTRACTOR_API": "https://appx-sign-urls-hsyhd-c7ebb96126e0.herokuapp.com",
-"VID_CRYPT_API": "https://vid-crypt-ext345-d7d538b510fc.herokuapp.com",
+"VID_CRYPT_API": "https://vid-cryptextrf-f4aa85279572.herokuapp.com",
 
 
 "ADDA247_API": "https://adda247api.vercel.app",
